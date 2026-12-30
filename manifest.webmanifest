@@ -1,0 +1,10 @@
+{
+  "name": "TraceLens AI",
+  "short_name": "TraceLens",
+  "description": "Private visual intelligence and photo organization.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090b12",
+  "theme_color": "#090b12",
+  "icons": [{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
